@@ -10,7 +10,7 @@ public:
                 //ans.push_back(mpp[x]);
                 //ans.push_back(i);
                 return {mpp[x],i};
-                break;
+                //break;
             }
             mpp[nums[i]] = i;
         }
