@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/keku14/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/keku14/LEETCODE/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/keku14/LEETCODE/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/keku14/LEETCODE/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/keku14/LEETCODE/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/keku14/LEETCODE/tree/master/0200-number-of-islands) |
 | [0283-move-zeroes](https://github.com/keku14/LEETCODE/tree/master/0283-move-zeroes) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/keku14/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/keku14/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0189-rotate-array](https://github.com/keku14/LEETCODE/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/keku14/LEETCODE/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/keku14/LEETCODE/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/keku14/LEETCODE/tree/master/0287-find-the-duplicate-number) |
@@ -498,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/keku14/LEETCODE/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/keku14/LEETCODE/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/keku14/LEETCODE/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/keku14/LEETCODE/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/keku14/LEETCODE/tree/master/0202-happy-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/keku14/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/keku14/LEETCODE/tree/master/0477-total-hamming-distance) |
