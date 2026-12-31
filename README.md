@@ -636,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0924-minimize-malware-spread](https://github.com/keku14/LEETCODE/tree/master/0924-minimize-malware-spread) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/keku14/LEETCODE/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1462-course-schedule-iv](https://github.com/keku14/LEETCODE/tree/master/1462-course-schedule-iv) |
+| [1791-find-center-of-star-graph](https://github.com/keku14/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [2924-find-champion-ii](https://github.com/keku14/LEETCODE/tree/master/2924-find-champion-ii) |
 | [3310-remove-methods-from-project](https://github.com/keku14/LEETCODE/tree/master/3310-remove-methods-from-project) |
 ## Linked List
